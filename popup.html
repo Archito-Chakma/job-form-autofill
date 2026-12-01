@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8">
+<style>
+ body{font:13px "Noto Sans Bengali",Segoe UI,sans-serif;width:380px;margin:8px}
+ h4{margin:12px 0 4px;background:#e8f5ee;padding:4px 6px;border-radius:4px}
+ label{display:flex;gap:6px;align-items:center;margin:3px 0} label span{width:140px}
+ input,select{flex:1;padding:3px}
+ .bar{position:sticky;top:0;background:#fff;padding:6px 0;display:flex;gap:6px}
+ button{padding:6px 10px;cursor:pointer}
+ #root{max-height:430px;overflow:auto}
+</style>
+<div class="bar">
+ <button id="save">💾 Save</button><button id="fill">⚡ Autofill</button>
+ <button id="exp">Export</button><button id="imp">Import</button>
+ <input type="file" id="file" hidden accept=".json">
+</div>
+<div id="msg"></div><div id="root"></div>
+<script src="schema.js"></script><script src="popup.js"></script>
